@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\bookmanagementcrud5\\service\\defintion\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|solutionrelative:service\\defintion\\ibookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\bookmanagementcrud5\\migrations\\20260518161319_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|solutionrelative:migrations\\20260518161319_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\bookmanagementcrud5\\controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|solutionrelative:controllers\\bookcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\bookmanagementcrud5\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\bookmanagementcrud5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\bookmanagementcrud5\\service\\implementation\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|solutionrelative:service\\implementation\\bookservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\bookmanagementcrud5\\repository\\implementation\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|solutionrelative:repository\\implementation\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\bookmanagementcrud5\\repository\\definition\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|solutionrelative:repository\\definition\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\bookmanagementcrud5\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\bookmanagementcrud5\\entity\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC57E9F4-05E5-4FD3-95CC-69D191D03E70}|BookManagementCrud5.csproj|solutionrelative:entity\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260518161319_init.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Migrations\\20260518161319_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260518161319_init.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Migrations\\20260518161319_init.cs",
+              "RelativeToolTip": "Migrations\\20260518161319_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T16:13:19.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T14:48:42.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-18T13:54:33.161Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BookController.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Controllers\\BookController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BookController.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Controllers\\BookController.cs",
+              "RelativeToolTip": "Controllers\\BookController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAA9wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:39:21.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IBookService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Service\\Defintion\\IBookService.cs",
+              "RelativeDocumentMoniker": "Service\\Defintion\\IBookService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Service\\Defintion\\IBookService.cs",
+              "RelativeToolTip": "Service\\Defintion\\IBookService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:38:30.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Service\\implementation\\BookService.cs",
+              "RelativeDocumentMoniker": "Service\\implementation\\BookService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Service\\implementation\\BookService.cs",
+              "RelativeToolTip": "Service\\implementation\\BookService.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAswBgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:38:40.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Repository\\Implementation\\Repository.cs",
+              "RelativeDocumentMoniker": "Repository\\Implementation\\Repository.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Repository\\Implementation\\Repository.cs",
+              "RelativeToolTip": "Repository\\Implementation\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:38:01.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Repository\\Definition\\IRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Definition\\IRepository.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Repository\\Definition\\IRepository.cs",
+              "RelativeToolTip": "Repository\\Definition\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:37:51.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:36:04.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Entity\\Book.cs",
+              "RelativeDocumentMoniker": "Entity\\Book.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\BookManagementCrud5\\Entity\\Book.cs",
+              "RelativeToolTip": "Entity\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:36:20.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

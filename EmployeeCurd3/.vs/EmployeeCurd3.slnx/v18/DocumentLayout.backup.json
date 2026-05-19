@@ -1,0 +1,227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\employeecurd3\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\employeecurd3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\employeecurd3\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\employeecurd3\\service\\implementation\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|solutionrelative:service\\implementation\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\employeecurd3\\service\\definition\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|solutionrelative:service\\definition\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\employeecurd3\\repository\\implementation\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|solutionrelative:repository\\implementation\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\employeecurd3\\repository\\definition\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|solutionrelative:repository\\definition\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\employeecurd3\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\employeecurd3\\dto\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|solutionrelative:dto\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\employeecurd3\\entity\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|solutionrelative:entity\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\employeecurd3\\migrations\\20260515063826_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|solutionrelative:migrations\\20260515063826_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\employeecurd3\\employeecurd3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{80E0376A-3DB0-1ACE-D915-5F33BD384E1A}|EmployeeCurd3.csproj|solutionrelative:employeecurd3.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-15T05:30:42.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T06:09:57.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAuwFIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T06:14:18.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Service\\Implementation\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "Service\\Implementation\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Service\\Implementation\\EmployeeService.cs",
+              "RelativeToolTip": "Service\\Implementation\\EmployeeService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAiwCMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:39:04.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Service\\Definition\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "Service\\Definition\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Service\\Definition\\IEmployeeService.cs",
+              "RelativeToolTip": "Service\\Definition\\IEmployeeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:38:49.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Repository\\Implementation\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Implementation\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Repository\\Implementation\\EmployeeRepository.cs",
+              "RelativeToolTip": "Repository\\Implementation\\EmployeeRepository.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAqwD4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:37:15.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Repository\\Definition\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Definition\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Repository\\Definition\\IEmployeeRepository.cs",
+              "RelativeToolTip": "Repository\\Definition\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:36:58.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:29:08.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\DTO\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "DTO\\EmployeeDto.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\DTO\\EmployeeDto.cs",
+              "RelativeToolTip": "DTO\\EmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:34:35.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Entity\\Employee.cs",
+              "RelativeDocumentMoniker": "Entity\\Employee.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Entity\\Employee.cs",
+              "RelativeToolTip": "Entity\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T05:30:56.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260515063826_init.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Migrations\\20260515063826_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260515063826_init.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\Migrations\\20260515063826_init.cs",
+              "RelativeToolTip": "Migrations\\20260515063826_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T06:38:27.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EmployeeCurd3.csproj",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\EmployeeCurd3.csproj",
+              "RelativeDocumentMoniker": "EmployeeCurd3.csproj",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\EmployeeCurd3\\EmployeeCurd3.csproj",
+              "RelativeToolTip": "EmployeeCurd3.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-15T05:30:25.785Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

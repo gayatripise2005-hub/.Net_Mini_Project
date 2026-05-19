@@ -1,0 +1,221 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\customermanagementcrud6\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\customermanagementcrud6\\entity\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|solutionrelative:entity\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\customermanagementcrud6\\migrations\\20260516075713_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|solutionrelative:migrations\\20260516075713_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\customermanagementcrud6\\service\\definition\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|solutionrelative:service\\definition\\icustomerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\customermanagementcrud6\\service\\implementation\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|solutionrelative:service\\implementation\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\customermanagementcrud6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\customermanagementcrud6\\repository\\implementation\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|solutionrelative:repository\\implementation\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\customermanagementcrud6\\repository\\definition\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|solutionrelative:repository\\definition\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\customermanagementcrud6\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\customermanagementcrud6\\dto\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|solutionrelative:dto\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\customermanagementcrud6\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\customermanagementcrud6\\customermanagementcrud6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A974F8A5-77F7-B612-1F23-84FE9348404B}|CustomerManagementCrud6.csproj|solutionrelative:customermanagementcrud6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAIwH4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:54:54.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Service\\Definition\\ICustomerService.cs",
+              "RelativeDocumentMoniker": "Service\\Definition\\ICustomerService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Service\\Definition\\ICustomerService.cs",
+              "RelativeToolTip": "Service\\Definition\\ICustomerService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:53:34.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Entity\\Customer.cs",
+              "RelativeDocumentMoniker": "Entity\\Customer.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Entity\\Customer.cs",
+              "RelativeToolTip": "Entity\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:45:35.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20260516075713_init.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Migrations\\20260516075713_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260516075713_init.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Migrations\\20260516075713_init.cs",
+              "RelativeToolTip": "Migrations\\20260516075713_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:57:13.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Service\\Implementation\\CustomerService.cs",
+              "RelativeDocumentMoniker": "Service\\Implementation\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Service\\Implementation\\CustomerService.cs",
+              "RelativeToolTip": "Service\\Implementation\\CustomerService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:53:53.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvxwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T06:11:22.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Repository\\Implementation\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Implementation\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Repository\\Implementation\\CustomerRepository.cs",
+              "RelativeToolTip": "Repository\\Implementation\\CustomerRepository.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwBcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:51:02.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Repository\\Definition\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Definition\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Repository\\Definition\\ICustomerRepository.cs",
+              "RelativeToolTip": "Repository\\Definition\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAIwAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:50:34.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-16T06:09:32.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\DTO\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "DTO\\CustomerDto.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\DTO\\CustomerDto.cs",
+              "RelativeToolTip": "DTO\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:50:10.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T05:46:11.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerManagementCrud6.csproj",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\CustomerManagementCrud6.csproj",
+              "RelativeDocumentMoniker": "CustomerManagementCrud6.csproj",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CustomerManagementCrud6\\CustomerManagementCrud6.csproj",
+              "RelativeToolTip": "CustomerManagementCrud6.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-16T05:49:33.234Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

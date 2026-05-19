@@ -1,0 +1,6 @@
+@UserProfileDto8_HostAddress = http://localhost:5077
+
+GET {{UserProfileDto8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

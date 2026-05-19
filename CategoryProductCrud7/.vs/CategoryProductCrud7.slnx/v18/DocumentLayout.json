@@ -1,0 +1,297 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\service\\implementation\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:service\\implementation\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Migrations\\20260518090633_init2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260518090633_init2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\entity\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:entity\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\entity\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:entity\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\repository\\implementation\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:repository\\implementation\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\service\\definition\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:service\\definition\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\repository\\definition\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:repository\\definition\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\service\\implementation\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:service\\implementation\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\service\\definition\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:service\\definition\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\entity\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:entity\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\categoryproductcrud7\\categoryproductcrud7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8F1B3533-C245-B021-B46C-D4E1AD0F5210}|CategoryProductCrud7.csproj|solutionrelative:categoryproductcrud7.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Service\\Implementation\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Service\\Implementation\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Service\\Implementation\\CategoryService.cs",
+              "RelativeToolTip": "Service\\Implementation\\CategoryService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:57:43.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T08:56:39.125Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAmwIwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:59:06.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260518090633_init2.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Migrations\\20260518090633_init2.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260518090633_init2.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Migrations\\20260518090633_init2.cs",
+              "RelativeToolTip": "Migrations\\20260518090633_init2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T09:06:34.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Repository\\Definition\\IRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Definition\\IRepository.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Repository\\Definition\\IRepository.cs",
+              "RelativeToolTip": "Repository\\Definition\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:49:27.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Service\\Implementation\\ProductService.cs",
+              "RelativeDocumentMoniker": "Service\\Implementation\\ProductService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Service\\Implementation\\ProductService.cs",
+              "RelativeToolTip": "Service\\Implementation\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:57:59.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IProductservice.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Service\\Definition\\IProductservice.cs",
+              "RelativeDocumentMoniker": "Service\\Definition\\IProductservice.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Service\\Definition\\IProductservice.cs",
+              "RelativeToolTip": "Service\\Definition\\IProductservice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:56:59.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:40:05.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Repository\\Implementation\\Repository.cs",
+              "RelativeDocumentMoniker": "Repository\\Implementation\\Repository.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Repository\\Implementation\\Repository.cs",
+              "RelativeToolTip": "Repository\\Implementation\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:51:00.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-17T08:55:52.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Entity\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "Entity\\Model\\Product.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Entity\\Model\\Product.cs",
+              "RelativeToolTip": "Entity\\Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:41:50.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Entity\\Model\\Category.cs",
+              "RelativeDocumentMoniker": "Entity\\Model\\Category.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Entity\\Model\\Category.cs",
+              "RelativeToolTip": "Entity\\Model\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:40:57.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Service\\Definition\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Service\\Definition\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Service\\Definition\\ICategoryService.cs",
+              "RelativeToolTip": "Service\\Definition\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:56:41.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:59:36.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Entity\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Entity\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\Entity\\BaseEntity.cs",
+              "RelativeToolTip": "Entity\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T10:41:19.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CategoryProductCrud7.csproj",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\CategoryProductCrud7.csproj",
+              "RelativeDocumentMoniker": "CategoryProductCrud7.csproj",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\CategoryProductCrud7\\CategoryProductCrud7.csproj",
+              "RelativeToolTip": "CategoryProductCrud7.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-16T10:38:36.338Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

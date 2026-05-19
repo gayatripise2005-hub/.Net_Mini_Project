@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\todolistapi4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\todolistapi4\\controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|solutionrelative:controllers\\todocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\todolistapi4\\service\\implementation\\todoitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|solutionrelative:service\\implementation\\todoitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\todolistapi4\\repository\\implementation\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|solutionrelative:repository\\implementation\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\todolistapi4\\migrations\\20260518130200_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|solutionrelative:migrations\\20260518130200_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\todolistapi4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\todolistapi4\\service\\definition\\itodoitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|solutionrelative:service\\definition\\itodoitemservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\todolistapi4\\repository\\definition\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|solutionrelative:repository\\definition\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\todolistapi4\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\todolistapi4\\entity\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{476A28E7-3404-CE11-683A-6DC61C9819FF}|TodoListAPI4.csproj|solutionrelative:entity\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260518130200_init.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Migrations\\20260518130200_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260518130200_init.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Migrations\\20260518130200_init.cs",
+              "RelativeToolTip": "Migrations\\20260518130200_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T13:02:01.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TodoItemService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Service\\Implementation\\TodoItemService.cs",
+              "RelativeDocumentMoniker": "Service\\Implementation\\TodoItemService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Service\\Implementation\\TodoItemService.cs",
+              "RelativeToolTip": "Service\\Implementation\\TodoItemService.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAkwFIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:12:10.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ITodoItemService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Service\\Definition\\ITodoItemService.cs",
+              "RelativeDocumentMoniker": "Service\\Definition\\ITodoItemService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Service\\Definition\\ITodoItemService.cs",
+              "RelativeToolTip": "Service\\Definition\\ITodoItemService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:11:51.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T12:27:11.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TodoController.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Controllers\\TodoController.cs",
+              "RelativeDocumentMoniker": "Controllers\\TodoController.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Controllers\\TodoController.cs",
+              "RelativeToolTip": "Controllers\\TodoController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T12:30:54.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Repository\\Implementation\\Repository.cs",
+              "RelativeDocumentMoniker": "Repository\\Implementation\\Repository.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Repository\\Implementation\\Repository.cs",
+              "RelativeToolTip": "Repository\\Implementation\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:07:45.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Repository\\Definition\\IRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\Definition\\IRepository.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Repository\\Definition\\IRepository.cs",
+              "RelativeToolTip": "Repository\\Definition\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:07:17.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-15T11:32:29.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:04:22.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TodoItem.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Entity\\TodoItem.cs",
+              "RelativeDocumentMoniker": "Entity\\TodoItem.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\TodoListAPI4\\Entity\\TodoItem.cs",
+              "RelativeToolTip": "Entity\\TodoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-15T11:06:50.911Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

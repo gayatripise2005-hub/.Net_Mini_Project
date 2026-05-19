@@ -1,0 +1,6 @@
+@CustomerManagementCrud6_HostAddress = http://localhost:5189
+
+GET {{CustomerManagementCrud6_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

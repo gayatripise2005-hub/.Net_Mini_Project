@@ -1,0 +1,309 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\entity\\product\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:entity\\product\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\entity\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:entity\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\entity\\product\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:entity\\product\\productimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\service\\products\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:service\\products\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\service\\products\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:service\\products\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\repositories\\defination\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:repositories\\defination\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\model dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:model dto\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\repositories\\implementation\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:repositories\\implementation\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\model dto\\pageresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:model dto\\pageresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\model dto\\productcreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:model dto\\productcreateupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\helper\\imagehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:helper\\imagehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\ecommercemanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:ecommercemanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\entity\\isoftdeleted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:entity\\isoftdeleted.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|c:\\users\\gayat\\onedrive\\desktop\\techrel\\microservice\\ecommercemanagement\\migrations\\20260423035025_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC5E3610-796B-1557-75A0-FAF4DB484CFE}|ECommerceManagement.csproj|solutionrelative:migrations\\20260423035025_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T03:11:23.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-23T03:34:44.609Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAowGsAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:23:55.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Service\\Products\\IProductService.cs",
+              "RelativeDocumentMoniker": "Service\\Products\\IProductService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Service\\Products\\IProductService.cs",
+              "RelativeToolTip": "Service\\Products\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:06:07.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Entity\\Product\\Product.cs",
+              "RelativeDocumentMoniker": "Entity\\Product\\Product.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Entity\\Product\\Product.cs",
+              "RelativeToolTip": "Entity\\Product\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T07:32:57.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductImage.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Entity\\Product\\ProductImage.cs",
+              "RelativeDocumentMoniker": "Entity\\Product\\ProductImage.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Entity\\Product\\ProductImage.cs",
+              "RelativeToolTip": "Entity\\Product\\ProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T07:34:25.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T08:32:38.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20260423035025_init.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Migrations\\20260423035025_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260423035025_init.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Migrations\\20260423035025_init.cs",
+              "RelativeToolTip": "Migrations\\20260423035025_init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T03:50:25.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Service\\Products\\ProductService.cs",
+              "RelativeDocumentMoniker": "Service\\Products\\ProductService.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Service\\Products\\ProductService.cs",
+              "RelativeToolTip": "Service\\Products\\ProductService.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAmwIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T17:06:24.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Entity\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Entity\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Entity\\BaseEntity.cs",
+              "RelativeToolTip": "Entity\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T07:34:39.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Repositories\\Defination\\IRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Defination\\IRepository.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Repositories\\Defination\\IRepository.cs",
+              "RelativeToolTip": "Repositories\\Defination\\IRepository.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA+wBsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:01:24.929Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Model DTO\\ProductDto.cs",
+              "RelativeDocumentMoniker": "Model DTO\\ProductDto.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Model DTO\\ProductDto.cs",
+              "RelativeToolTip": "Model DTO\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-22T03:07:12.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Repositories\\Implementation\\Repository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementation\\Repository.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Repositories\\Implementation\\Repository.cs",
+              "RelativeToolTip": "Repositories\\Implementation\\Repository.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T11:01:48.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductCreateUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Model DTO\\ProductCreateUpdateDto.cs",
+              "RelativeDocumentMoniker": "Model DTO\\ProductCreateUpdateDto.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Model DTO\\ProductCreateUpdateDto.cs",
+              "RelativeToolTip": "Model DTO\\ProductCreateUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T09:02:28.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PageResult.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Model DTO\\PageResult.cs",
+              "RelativeDocumentMoniker": "Model DTO\\PageResult.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Model DTO\\PageResult.cs",
+              "RelativeToolTip": "Model DTO\\PageResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T09:13:07.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ImageHelper.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Helper\\ImageHelper.cs",
+              "RelativeDocumentMoniker": "Helper\\ImageHelper.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Helper\\ImageHelper.cs",
+              "RelativeToolTip": "Helper\\ImageHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T08:56:49.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ECommerceManagement.csproj",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\ECommerceManagement.csproj",
+              "RelativeDocumentMoniker": "ECommerceManagement.csproj",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\ECommerceManagement.csproj",
+              "RelativeToolTip": "ECommerceManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-21T08:56:03.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ISoftDeleted.cs",
+              "DocumentMoniker": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Entity\\ISoftDeleted.cs",
+              "RelativeDocumentMoniker": "Entity\\ISoftDeleted.cs",
+              "ToolTip": "C:\\Users\\gayat\\OneDrive\\Desktop\\TechRel\\MicroService\\ECommerceManagement\\Entity\\ISoftDeleted.cs",
+              "RelativeToolTip": "Entity\\ISoftDeleted.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-21T07:34:59.889Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
